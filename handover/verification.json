@@ -1,0 +1,256 @@
+{
+  "generatedAt": "2026-12-05T19:27:26.102Z",
+  "workOrder": {
+    "maxClocks": 4,
+    "maxPeak": 2,
+    "registerLimit": 2,
+    "witnessClocks": 2
+  },
+  "shift": {
+    "policy": "away",
+    "impulse": 2,
+    "stopAfterClock": 3,
+    "initialRegisters": [
+      2,
+      -2,
+      2
+    ]
+  },
+  "adopted": {
+    "comps": [
+      1,
+      -2,
+      1
+    ],
+    "clocks": 3,
+    "peak": 2,
+    "correctionSteps": [
+      4,
+      5,
+      6
+    ],
+    "lastCorrectionStep": 6,
+    "targetRegister": 2,
+    "witnessSteps": [
+      7,
+      8
+    ],
+    "witnessRegisters": [
+      -2,
+      2
+    ]
+  },
+  "finalWalk": [
+    {
+      "step": 1,
+      "input": 2,
+      "compensation": null,
+      "before": 0,
+      "quarter": 8,
+      "register": 2,
+      "epoch": 0
+    },
+    {
+      "step": 2,
+      "input": 0,
+      "compensation": null,
+      "before": 2,
+      "quarter": -6,
+      "register": -2,
+      "epoch": 0
+    },
+    {
+      "step": 3,
+      "input": 0,
+      "compensation": null,
+      "before": -2,
+      "quarter": 6,
+      "register": 2,
+      "epoch": 0
+    },
+    {
+      "step": 4,
+      "input": 1,
+      "compensation": 1,
+      "before": 2,
+      "quarter": -2,
+      "register": -1,
+      "epoch": 0
+    },
+    {
+      "step": 5,
+      "input": -2,
+      "compensation": -2,
+      "before": -1,
+      "quarter": -5,
+      "register": -1,
+      "epoch": 0
+    },
+    {
+      "step": 6,
+      "input": 1,
+      "compensation": 1,
+      "before": -1,
+      "quarter": 7,
+      "register": 2,
+      "epoch": 0
+    },
+    {
+      "step": 7,
+      "input": 0,
+      "compensation": null,
+      "before": 2,
+      "quarter": -6,
+      "register": -2,
+      "epoch": 0
+    },
+    {
+      "step": 8,
+      "input": 0,
+      "compensation": null,
+      "before": -2,
+      "quarter": 6,
+      "register": 2,
+      "epoch": 0
+    }
+  ],
+  "reopenProof": {
+    "clock3FileTicks": 3,
+    "clock3RestoredRegister": 2,
+    "clock3ContinueTick4Register": -2,
+    "afterFirstCompFileTicks": 4,
+    "afterFirstCompRegister": -1,
+    "afterFirstCompPlanDone": 1,
+    "nextComp": -2,
+    "plannedClocksAbsentFromWalkedLog": true
+  },
+  "upstream": {
+    "senderWavByteMatchesRecord": true,
+    "senderClockPng": "Original clock evidence verified.",
+    "receiverWavMatchesCanonicalPlus2Clock8": true,
+    "recordSchema": "register-ring@1",
+    "recordStateKeys": [
+      "policy",
+      "impulse",
+      "register",
+      "epoch",
+      "log",
+      "samples",
+      "workOrder",
+      "plan"
+    ]
+  },
+  "mergeMatrixAdopted": [
+    {
+      "localStart": 6,
+      "recordMapping": false,
+      "ready": true,
+      "ok": false,
+      "framesChecked": 160,
+      "zeroFrames": 0,
+      "mismatchFrames": 160,
+      "blocks": [
+        {
+          "senderStep": 7,
+          "localStep": 6,
+          "ready": true,
+          "zeroFrames": 0,
+          "maxAbsSum": 8192
+        },
+        {
+          "senderStep": 8,
+          "localStep": 7,
+          "ready": true,
+          "zeroFrames": 0,
+          "maxAbsSum": 8192
+        }
+      ]
+    },
+    {
+      "localStart": 7,
+      "recordMapping": true,
+      "ready": true,
+      "ok": true,
+      "framesChecked": 160,
+      "zeroFrames": 160,
+      "mismatchFrames": 0,
+      "blocks": [
+        {
+          "senderStep": 7,
+          "localStep": 7,
+          "ready": true,
+          "zeroFrames": 80,
+          "maxAbsSum": 0
+        },
+        {
+          "senderStep": 8,
+          "localStep": 8,
+          "ready": true,
+          "zeroFrames": 80,
+          "maxAbsSum": 0
+        }
+      ]
+    }
+  ],
+  "pcmZeroStartsForAdoptedWitnesses": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "designatedStart": 7,
+  "tradeoffAlternative": {
+    "comps": [
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "clocks": 4,
+    "peak": 1,
+    "witnessSteps": [
+      8,
+      9
+    ],
+    "simulatedFinalRegisters": [
+      2,
+      -2,
+      2,
+      -1,
+      0,
+      1,
+      -2,
+      2,
+      -2
+    ],
+    "checkAtLocalStart6": {
+      "ok": true,
+      "zeroFrames": 160,
+      "blocks": [
+        {
+          "senderStep": 8,
+          "localStep": 6,
+          "zeroFrames": 80,
+          "maxAbsSum": 0
+        },
+        {
+          "senderStep": 9,
+          "localStep": 7,
+          "zeroFrames": 80,
+          "maxAbsSum": 0
+        }
+      ]
+    },
+    "checkAtLocalStart7": {
+      "ok": false,
+      "mismatchFrames": 160
+    },
+    "note": "Not adopted and not present in the delivered walked record; shown only to document the +1-clock / peak-1 tradeoff."
+  },
+  "gates": {
+    "upstreamAudioAndClock": true,
+    "designatedMergeZero": true,
+    "prescribedStart6OffByOneFails": true,
+    "alternativeStart6Zero": true
+  }
+}

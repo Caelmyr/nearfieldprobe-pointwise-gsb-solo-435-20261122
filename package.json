@@ -1,0 +1,12 @@
+{
+  "name": "register-ring",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Register Ring fixed-point listening bench with integer compensation and receiving line-merge verification",
+  "scripts": {
+    "test": "node --test",
+    "serve": "python3 -m http.server 8000",
+    "handover": "node tools/handover.mjs all",
+    "handover:staged": "node tools/handover.mjs baseline && node tools/handover.mjs plan && node tools/handover.mjs finish && node tools/handover.mjs receiver && node tools/handover.mjs verify"
+  }
+}

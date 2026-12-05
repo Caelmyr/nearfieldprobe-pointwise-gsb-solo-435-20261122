@@ -1,0 +1,700 @@
+{
+  "schema": "register-ring@1",
+  "state": {
+    "policy": "away",
+    "impulse": 2,
+    "register": 2,
+    "epoch": 0,
+    "log": [
+      {
+        "type": "tick"
+      },
+      {
+        "type": "tick"
+      },
+      {
+        "type": "tick"
+      },
+      {
+        "type": "tick",
+        "comp": 1
+      },
+      {
+        "type": "tick",
+        "comp": -2
+      },
+      {
+        "type": "tick",
+        "comp": 1
+      },
+      {
+        "type": "tick"
+      },
+      {
+        "type": "tick"
+      }
+    ],
+    "samples": [
+      {
+        "step": 1,
+        "input": 2,
+        "before": 0,
+        "quarter": 8,
+        "register": 2,
+        "epoch": 0
+      },
+      {
+        "step": 2,
+        "input": 0,
+        "before": 2,
+        "quarter": -6,
+        "register": -2,
+        "epoch": 0
+      },
+      {
+        "step": 3,
+        "input": 0,
+        "before": -2,
+        "quarter": 6,
+        "register": 2,
+        "epoch": 0
+      },
+      {
+        "step": 4,
+        "input": 1,
+        "before": 2,
+        "quarter": -2,
+        "register": -1,
+        "epoch": 0,
+        "compensation": 1
+      },
+      {
+        "step": 5,
+        "input": -2,
+        "before": -1,
+        "quarter": -5,
+        "register": -1,
+        "epoch": 0,
+        "compensation": -2
+      },
+      {
+        "step": 6,
+        "input": 1,
+        "before": -1,
+        "quarter": 7,
+        "register": 2,
+        "epoch": 0,
+        "compensation": 1
+      },
+      {
+        "step": 7,
+        "input": 0,
+        "before": 2,
+        "quarter": -6,
+        "register": -2,
+        "epoch": 0
+      },
+      {
+        "step": 8,
+        "input": 0,
+        "before": -2,
+        "quarter": 6,
+        "register": 2,
+        "epoch": 0
+      }
+    ],
+    "workOrder": {
+      "maxClocks": 4,
+      "maxPeak": 2,
+      "registerLimit": 2,
+      "witnessClocks": 2
+    },
+    "plan": {
+      "schema": "register-ring-correction-plan@1",
+      "workOrder": {
+        "maxClocks": 4,
+        "maxPeak": 2,
+        "registerLimit": 2,
+        "witnessClocks": 2
+      },
+      "policy": "away",
+      "stopStep": 3,
+      "stopRegister": 2,
+      "startStep": 4,
+      "candidates": [
+        {
+          "id": "1,-2,1",
+          "comps": [
+            1,
+            -2,
+            1
+          ],
+          "clocks": 3,
+          "peak": 2,
+          "sum": 0,
+          "startStep": 4,
+          "lastStep": 6,
+          "targetRegister": 2,
+          "path": [
+            {
+              "step": 4,
+              "compensation": 1,
+              "input": 1,
+              "before": 2,
+              "quarter": -2,
+              "register": -1
+            },
+            {
+              "step": 5,
+              "compensation": -2,
+              "input": -2,
+              "before": -1,
+              "quarter": -5,
+              "register": -1
+            },
+            {
+              "step": 6,
+              "compensation": 1,
+              "input": 1,
+              "before": -1,
+              "quarter": 7,
+              "register": 2
+            }
+          ],
+          "witnessSteps": [
+            7,
+            8
+          ],
+          "witnessRegisters": [
+            -2,
+            2
+          ],
+          "witnessPath": [
+            {
+              "step": 7,
+              "input": 0,
+              "before": 2,
+              "quarter": -6,
+              "register": -2
+            },
+            {
+              "step": 8,
+              "input": 0,
+              "before": -2,
+              "quarter": 6,
+              "register": 2
+            }
+          ],
+          "dominatedBy": []
+        },
+        {
+          "id": "0,-1,2,-1",
+          "comps": [
+            0,
+            -1,
+            2,
+            -1
+          ],
+          "clocks": 4,
+          "peak": 2,
+          "sum": 0,
+          "startStep": 4,
+          "lastStep": 7,
+          "targetRegister": -2,
+          "path": [
+            {
+              "step": 4,
+              "compensation": 0,
+              "input": 0,
+              "before": 2,
+              "quarter": -6,
+              "register": -2
+            },
+            {
+              "step": 5,
+              "compensation": -1,
+              "input": -1,
+              "before": -2,
+              "quarter": 2,
+              "register": 1
+            },
+            {
+              "step": 6,
+              "compensation": 2,
+              "input": 2,
+              "before": 1,
+              "quarter": 5,
+              "register": 1
+            },
+            {
+              "step": 7,
+              "compensation": -1,
+              "input": -1,
+              "before": 1,
+              "quarter": -7,
+              "register": -2
+            }
+          ],
+          "witnessSteps": [
+            8,
+            9
+          ],
+          "witnessRegisters": [
+            2,
+            -2
+          ],
+          "witnessPath": [
+            {
+              "step": 8,
+              "input": 0,
+              "before": -2,
+              "quarter": 6,
+              "register": 2
+            },
+            {
+              "step": 9,
+              "input": 0,
+              "before": 2,
+              "quarter": -6,
+              "register": -2
+            }
+          ],
+          "dominatedBy": [
+            0,
+            3
+          ]
+        },
+        {
+          "id": "1,-2,1,0",
+          "comps": [
+            1,
+            -2,
+            1,
+            0
+          ],
+          "clocks": 4,
+          "peak": 2,
+          "sum": 0,
+          "startStep": 4,
+          "lastStep": 7,
+          "targetRegister": -2,
+          "path": [
+            {
+              "step": 4,
+              "compensation": 1,
+              "input": 1,
+              "before": 2,
+              "quarter": -2,
+              "register": -1
+            },
+            {
+              "step": 5,
+              "compensation": -2,
+              "input": -2,
+              "before": -1,
+              "quarter": -5,
+              "register": -1
+            },
+            {
+              "step": 6,
+              "compensation": 1,
+              "input": 1,
+              "before": -1,
+              "quarter": 7,
+              "register": 2
+            },
+            {
+              "step": 7,
+              "compensation": 0,
+              "input": 0,
+              "before": 2,
+              "quarter": -6,
+              "register": -2
+            }
+          ],
+          "witnessSteps": [
+            8,
+            9
+          ],
+          "witnessRegisters": [
+            2,
+            -2
+          ],
+          "witnessPath": [
+            {
+              "step": 8,
+              "input": 0,
+              "before": -2,
+              "quarter": 6,
+              "register": 2
+            },
+            {
+              "step": 9,
+              "input": 0,
+              "before": 2,
+              "quarter": -6,
+              "register": -2
+            }
+          ],
+          "dominatedBy": [
+            0,
+            3
+          ]
+        },
+        {
+          "id": "1,-1,1,-1",
+          "comps": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "clocks": 4,
+          "peak": 1,
+          "sum": 0,
+          "startStep": 4,
+          "lastStep": 7,
+          "targetRegister": -2,
+          "path": [
+            {
+              "step": 4,
+              "compensation": 1,
+              "input": 1,
+              "before": 2,
+              "quarter": -2,
+              "register": -1
+            },
+            {
+              "step": 5,
+              "compensation": -1,
+              "input": -1,
+              "before": -1,
+              "quarter": -1,
+              "register": 0
+            },
+            {
+              "step": 6,
+              "compensation": 1,
+              "input": 1,
+              "before": 0,
+              "quarter": 4,
+              "register": 1
+            },
+            {
+              "step": 7,
+              "compensation": -1,
+              "input": -1,
+              "before": 1,
+              "quarter": -7,
+              "register": -2
+            }
+          ],
+          "witnessSteps": [
+            8,
+            9
+          ],
+          "witnessRegisters": [
+            2,
+            -2
+          ],
+          "witnessPath": [
+            {
+              "step": 8,
+              "input": 0,
+              "before": -2,
+              "quarter": 6,
+              "register": 2
+            },
+            {
+              "step": 9,
+              "input": 0,
+              "before": 2,
+              "quarter": -6,
+              "register": -2
+            }
+          ],
+          "dominatedBy": []
+        },
+        {
+          "id": "1,0,1,-2",
+          "comps": [
+            1,
+            0,
+            1,
+            -2
+          ],
+          "clocks": 4,
+          "peak": 2,
+          "sum": 0,
+          "startStep": 4,
+          "lastStep": 7,
+          "targetRegister": -2,
+          "path": [
+            {
+              "step": 4,
+              "compensation": 1,
+              "input": 1,
+              "before": 2,
+              "quarter": -2,
+              "register": -1
+            },
+            {
+              "step": 5,
+              "compensation": 0,
+              "input": 0,
+              "before": -1,
+              "quarter": 3,
+              "register": 1
+            },
+            {
+              "step": 6,
+              "compensation": 1,
+              "input": 1,
+              "before": 1,
+              "quarter": 1,
+              "register": 0
+            },
+            {
+              "step": 7,
+              "compensation": -2,
+              "input": -2,
+              "before": 0,
+              "quarter": -8,
+              "register": -2
+            }
+          ],
+          "witnessSteps": [
+            8,
+            9
+          ],
+          "witnessRegisters": [
+            2,
+            -2
+          ],
+          "witnessPath": [
+            {
+              "step": 8,
+              "input": 0,
+              "before": -2,
+              "quarter": 6,
+              "register": 2
+            },
+            {
+              "step": 9,
+              "input": 0,
+              "before": 2,
+              "quarter": -6,
+              "register": -2
+            }
+          ],
+          "dominatedBy": [
+            0,
+            3
+          ]
+        }
+      ],
+      "frontier": [
+        0,
+        3
+      ],
+      "recommendation": 0,
+      "adopted": {
+        "id": "1,-2,1",
+        "comps": [
+          1,
+          -2,
+          1
+        ],
+        "clocks": 3,
+        "peak": 2,
+        "sum": 0,
+        "startStep": 4,
+        "lastStep": 6,
+        "targetRegister": 2,
+        "path": [
+          {
+            "step": 4,
+            "compensation": 1,
+            "input": 1,
+            "before": 2,
+            "quarter": -2,
+            "register": -1
+          },
+          {
+            "step": 5,
+            "compensation": -2,
+            "input": -2,
+            "before": -1,
+            "quarter": -5,
+            "register": -1
+          },
+          {
+            "step": 6,
+            "compensation": 1,
+            "input": 1,
+            "before": -1,
+            "quarter": 7,
+            "register": 2
+          }
+        ],
+        "witnessSteps": [
+          7,
+          8
+        ],
+        "witnessRegisters": [
+          -2,
+          2
+        ],
+        "witnessPath": [
+          {
+            "step": 7,
+            "input": 0,
+            "before": 2,
+            "quarter": -6,
+            "register": -2
+          },
+          {
+            "step": 8,
+            "input": 0,
+            "before": -2,
+            "quarter": 6,
+            "register": 2
+          }
+        ],
+        "dominatedBy": []
+      },
+      "selection": {
+        "rule": "A plan is excluded when another compliant plan uses fewer correction clocks with no higher per-clock peak, or a lower peak with no more clocks.",
+        "adoptedIndex": 0,
+        "adoptedNote": "Workbench choice: fewest correction clocks first (3), then lowest peak (2); the remaining Pareto plan is recorded as the tradeoff alternative.",
+        "alternatives": [
+          {
+            "index": 3,
+            "comps": [
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "clocks": 4,
+            "peak": 1,
+            "extraClocks": 1,
+            "peakDelta": -1,
+            "witnessSteps": [
+              8,
+              9
+            ],
+            "costNote": "Alternative [1,-1,1,-1] occupies 4 correction clock(s) vs 3 (+1 clock) and peaks at 1 vs 2 (1 lower peak)."
+          }
+        ],
+        "excluded": [
+          {
+            "index": 1,
+            "comps": [
+              0,
+              -1,
+              2,
+              -1
+            ],
+            "clocks": 4,
+            "peak": 2,
+            "dominatedBy": [
+              {
+                "index": 0,
+                "comps": [
+                  1,
+                  -2,
+                  1
+                ],
+                "clocks": 3,
+                "peak": 2
+              },
+              {
+                "index": 3,
+                "comps": [
+                  1,
+                  -1,
+                  1,
+                  -1
+                ],
+                "clocks": 4,
+                "peak": 1
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "comps": [
+              1,
+              -2,
+              1,
+              0
+            ],
+            "clocks": 4,
+            "peak": 2,
+            "dominatedBy": [
+              {
+                "index": 0,
+                "comps": [
+                  1,
+                  -2,
+                  1
+                ],
+                "clocks": 3,
+                "peak": 2
+              },
+              {
+                "index": 3,
+                "comps": [
+                  1,
+                  -1,
+                  1,
+                  -1
+                ],
+                "clocks": 4,
+                "peak": 1
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "comps": [
+              1,
+              0,
+              1,
+              -2
+            ],
+            "clocks": 4,
+            "peak": 2,
+            "dominatedBy": [
+              {
+                "index": 0,
+                "comps": [
+                  1,
+                  -2,
+                  1
+                ],
+                "clocks": 3,
+                "peak": 2
+              },
+              {
+                "index": 3,
+                "comps": [
+                  1,
+                  -1,
+                  1,
+                  -1
+                ],
+                "clocks": 4,
+                "peak": 1
+              }
+            ]
+          }
+        ]
+      },
+      "feasible": true,
+      "message": "Found 5 compliant compensation plan(s); workbench adopts 3 clock(s) [1,-2,1] (peak 2).",
+      "chosenIndex": 0
+    }
+  }
+}

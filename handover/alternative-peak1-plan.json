@@ -1,0 +1,176 @@
+{
+  "schema": "register-ring-correction-plan@1",
+  "workOrder": {
+    "maxClocks": 4,
+    "maxPeak": 1,
+    "registerLimit": 2,
+    "witnessClocks": 2
+  },
+  "policy": "away",
+  "stopStep": 3,
+  "stopRegister": 2,
+  "startStep": 4,
+  "candidates": [
+    {
+      "id": "1,-1,1,-1",
+      "comps": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "clocks": 4,
+      "peak": 1,
+      "sum": 0,
+      "startStep": 4,
+      "lastStep": 7,
+      "targetRegister": -2,
+      "path": [
+        {
+          "step": 4,
+          "compensation": 1,
+          "input": 1,
+          "before": 2,
+          "quarter": -2,
+          "register": -1
+        },
+        {
+          "step": 5,
+          "compensation": -1,
+          "input": -1,
+          "before": -1,
+          "quarter": -1,
+          "register": 0
+        },
+        {
+          "step": 6,
+          "compensation": 1,
+          "input": 1,
+          "before": 0,
+          "quarter": 4,
+          "register": 1
+        },
+        {
+          "step": 7,
+          "compensation": -1,
+          "input": -1,
+          "before": 1,
+          "quarter": -7,
+          "register": -2
+        }
+      ],
+      "witnessSteps": [
+        8,
+        9
+      ],
+      "witnessRegisters": [
+        2,
+        -2
+      ],
+      "witnessPath": [
+        {
+          "step": 8,
+          "input": 0,
+          "before": -2,
+          "quarter": 6,
+          "register": 2
+        },
+        {
+          "step": 9,
+          "input": 0,
+          "before": 2,
+          "quarter": -6,
+          "register": -2
+        }
+      ],
+      "dominatedBy": []
+    }
+  ],
+  "frontier": [
+    0
+  ],
+  "recommendation": 0,
+  "adopted": {
+    "id": "1,-1,1,-1",
+    "comps": [
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "clocks": 4,
+    "peak": 1,
+    "sum": 0,
+    "startStep": 4,
+    "lastStep": 7,
+    "targetRegister": -2,
+    "path": [
+      {
+        "step": 4,
+        "compensation": 1,
+        "input": 1,
+        "before": 2,
+        "quarter": -2,
+        "register": -1
+      },
+      {
+        "step": 5,
+        "compensation": -1,
+        "input": -1,
+        "before": -1,
+        "quarter": -1,
+        "register": 0
+      },
+      {
+        "step": 6,
+        "compensation": 1,
+        "input": 1,
+        "before": 0,
+        "quarter": 4,
+        "register": 1
+      },
+      {
+        "step": 7,
+        "compensation": -1,
+        "input": -1,
+        "before": 1,
+        "quarter": -7,
+        "register": -2
+      }
+    ],
+    "witnessSteps": [
+      8,
+      9
+    ],
+    "witnessRegisters": [
+      2,
+      -2
+    ],
+    "witnessPath": [
+      {
+        "step": 8,
+        "input": 0,
+        "before": -2,
+        "quarter": 6,
+        "register": 2
+      },
+      {
+        "step": 9,
+        "input": 0,
+        "before": 2,
+        "quarter": -6,
+        "register": -2
+      }
+    ],
+    "dominatedBy": []
+  },
+  "selection": {
+    "rule": "A plan is excluded when another compliant plan uses fewer correction clocks with no higher per-clock peak, or a lower peak with no more clocks.",
+    "adoptedIndex": 0,
+    "adoptedNote": "Workbench choice: fewest correction clocks first (4), then lowest peak (1); the remaining Pareto plan is recorded as the tradeoff alternative.",
+    "alternatives": [],
+    "excluded": []
+  },
+  "feasible": true,
+  "message": "Found 1 compliant compensation plan(s); workbench adopts 4 clock(s) [1,-1,1,-1] (peak 1)."
+}
